@@ -20,11 +20,11 @@ Welcome to the mlinitiative wiki!
 * [**Visual**: Neural Networks (3Blue1Brown)](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 
 
-#### Back-Propagation
-* [Brief Introduction](https://skymind.ai/wiki/backpropagation)
-    * Good for getting a grasp of the concept behind backpropagation in brief.
-* [**In-Depth**: How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
-    * For getting an in-depth understanding of BackPropagation Algorithm and Implementing your own in Python.
+* #### Back-Propagation
+    * [Brief Introduction](https://skymind.ai/wiki/backpropagation)
+        * Good for getting a grasp of the concept behind backpropagation in brief.
+    * [**In-Depth**: How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
+        * For getting an in-depth understanding of BackPropagation Algorithm and Implementing your own in Python.
 
 ### Convolutional Neural Networks
 * [**Visual**: Introduction To CNNs](https://www.youtube.com/watch?v=FmpDIaiMIeA)
