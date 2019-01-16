@@ -1,6 +1,7 @@
 Welcome to the mlinitiative wiki!
 
-### Machine Learning
+### Machine Learning Maths!
+[How to learn Maths fast...](https://www.youtube.com/watch?v=YzfdL58virc)
 * #### Linear Algebra:
     * [**Visual**: Essence of Linear Algebra (3Blue1Brown)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * #### Calculus:
