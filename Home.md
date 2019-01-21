@@ -20,7 +20,6 @@ Welcome to the mlinitiative wiki!
     * Recommended for a good understanding of the underlying origin & working of Neural Networks
 * [**Visual**: Neural Networks (3Blue1Brown)](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 
-
 * #### Back-Propagation
     * [Brief Introduction](https://skymind.ai/wiki/backpropagation)
         * Good for getting a grasp of the concept behind backpropagation in brief.
@@ -33,6 +32,8 @@ Welcome to the mlinitiative wiki!
     * Useful to get an initial idea of a simple implementation of CNN. You can use it to get an idea, but don't expect to understand everything in the code, you'll get familiar with Keras & Tensorflow over time.
 * #### **Visual**: Working of CNNs
     * [Visualization #1](https://www.youtube.com/watch?v=f0t-OCG79-U)
+* [Cool Tool to Visualize Your own Neural Network Model](https://github.com/lutzroeder/Netron)
+
 
 ### Autonomous Cars
 * [Short Wiki for the science behind Autonomous Cars](https://skymind.ai/wiki/autonomous-vehicle)
