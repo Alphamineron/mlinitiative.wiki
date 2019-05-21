@@ -1,4 +1,4 @@
-Welcome to the mlinitiative wiki!
+![Image saying Introduction to Machine Learning](https://community-cdn-digitalocean-com.global.ssl.fastly.net/assets/tutorials/images/large/introduction-to-machine-learning_social.png?1510178550)
 
 ### Machine Learning Maths!
 [How to learn Maths fast...](https://www.youtube.com/watch?v=YzfdL58virc)
@@ -9,11 +9,22 @@ Welcome to the mlinitiative wiki!
 
 ### Modelling Intelligence in Computers
 * [Short Introduction to the Field (Recommended Read)](https://skymind.ai/wiki/ai-vs-machine-learning-vs-deep-learning)
-* [Beginner's Guide to Artificial Intelligence (AI)](https://skymind.ai/wiki/artificial-intelligence-ai)
+* [Digital Ocean's Introduction of Machine Learning](https://www.digitalocean.com/community/tutorials/an-introduction-to-machine-learning)
 * [Get Familiar with Machine Learning Concepts](https://skymind.ai/wiki/neural-network)
 * [Reference for some ML/DL Tuning Concepts](https://skymind.ai/wiki/neural-network-tuning)
 * [**Visual**: How Machines Learn (CGP Grey)](https://www.youtube.com/watch?v=R9OHn5ZF4Uo)
 * [**Visual**: How Machines *Really* Learn (CGP Grey)](https://www.youtube.com/watch?v=wvWpdrfoEv0)
+
+
+### Python3
+* [How To Code in Python3 - TUTORIAL SERIES](https://www.digitalocean.com/community/tutorial_series/how-to-code-in-python-3)
+<br> [**<sup>[pdf]</sup>**](https://assets.digitalocean.com/books/python/how-to-code-in-python.pdf) 
+* [Machine Learning Projects: Python — A DigitalOcean eBook](https://www.digitalocean.com/community/tutorials/machine-learning-projects-python-a-digitalocean-ebook)
+<br> [**<sup>[pdf]</sup>**](https://assets.digitalocean.com/books/python/how-to-code-in-python.pdf)
+[**<sup>[epub]</sup>**](https://do.co/py-ml-book-epub)
+[**<sup>[mobi]</sup>**](https://do.co/py-ml-book-mobi)
+
+
 
 ### Neural Networks
 * [**In-Depth**: Neural Networks](http://neuralnetworksanddeeplearning.com/chap1.html)
@@ -38,4 +49,5 @@ Welcome to the mlinitiative wiki!
 ### Autonomous Cars
 * [Short Wiki for the science behind Autonomous Cars](https://skymind.ai/wiki/autonomous-vehicle)
 
-<sup>|</sup> <sub><sup>*The Content is strictly for educational purposes. This GitHub repository is not meant to indicate/imply/claim any right on any of the content accessible by any of the links. Any content promoted by this repository does not belong to or is owned by me, Ankur Singh.*</sup></sub>
+<sup>|</sup> <sub><sup>*The Content is strictly for educational purposes. This GitHub repository is not meant to indicate/imply/claim any right on any of the content accessible by any of the links. Any content promoted by this repository does not belong to or is owned by me, Ankur Singh.
+If you own any resource/media used and wish for it to be taken down, create an issue - I'll remove it.*</sup></sub>
