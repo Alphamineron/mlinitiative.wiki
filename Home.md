@@ -1,3 +1,5 @@
+> If you have any suggestions, feel free to create an [issue](https://github.com/Alphamineron/mlinitiative/issues) and share your thoughts
+
 ![Image saying Introduction to Machine Learning](https://community-cdn-digitalocean-com.global.ssl.fastly.net/assets/tutorials/images/large/introduction-to-machine-learning_social.png?1510178550)
 
 ## Machine Learning Maths!
