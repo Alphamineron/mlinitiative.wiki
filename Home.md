@@ -45,9 +45,20 @@ Download the Python3.x version from [Anaconda's Official Website](https://www.an
 ---
 
 ## Python 3.x
+
+The best way I found to learn python was to simply try to build something, It can very well be a simple bookmark storing application. This is helpful if you're already aware of basic programming concepts such as OOP, functions, loops, DataStructures, etc...
+* [A Byte of Python](https://python.swaroopch.com/) (Recommended)
+<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An amazing **free** online book for getting started with Python or to brush up your skills if you're already good with Python.
+* Youtube Channel: [Python Programmer](https://www.youtube.com/user/consumerchampion) (Recommended)
+* [Quick Python + Numpy Intro - Stanford CS231n](http://cs231n.github.io/python-numpy-tutorial/)
+* [Comprehensive Resource for Python](https://lectures.quantecon.org/py/)
+* [DataQuest: Numpy tutorial](https://www.dataquest.io/blog/numpy-tutorial-python/)
+* Youtube: [10 Python Tips and Tricks For Writing Better Code](https://youtu.be/C-gEQdGVXbk)
+* Youtube Channel: [Corey Schafer](https://www.youtube.com/user/schafer5)
+<br>
+
 * [How To Code in Python3 - TUTORIAL SERIES](https://www.digitalocean.com/community/tutorial_series/how-to-code-in-python-3)
 <br> [**<sup>[pdf]</sup>**](https://assets.digitalocean.com/books/python/how-to-code-in-python.pdf) 
-* [Quick Python + Numpy Intro - Stanford CS231n](http://cs231n.github.io/python-numpy-tutorial/)
 * [Machine Learning Projects: Python — A DigitalOcean eBook](https://www.digitalocean.com/community/tutorials/machine-learning-projects-python-a-digitalocean-ebook)
 <br> [**<sup>[pdf]</sup>**](https://assets.digitalocean.com/books/python/how-to-code-in-python.pdf)
 [**<sup>[epub]</sup>**](https://do.co/py-ml-book-epub)
@@ -59,6 +70,8 @@ Download the Python3.x version from [Anaconda's Official Website](https://www.an
     * It provides quite an in-depth introduction to some common ML concepts that serve as a good gradual learning path for reaching Neural Networks and CNNs, although I'd recommend that you follow whichever topic that interests you right now rather than following the conventional route, it's a bit frustrating and harder than usual but it's worth it, I'd say.<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note:** This resource works well when you don't worship it as the only thing that you'd use to learn ML - Combine it with other stuff and Don't hesitate to search from medium articles or other sources for possible alternative explanations of the mentioned concepts.
 <br> [**<sup>[Video Lectures Available]</sup>**](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PLC1qU-LWwrF64f4QKQT-Vg5Wr4qEE1Zxk)
 * [Andrew Ng's ML Course (Do at least till Week3)](https://www.coursera.org/learn/machine-learning)
+<br> [**<sup>Python Implementation for Aid</sup>**](https://github.com/kaleko/CourseraML)
+<br><sup>(Only use as a last resort! Solve problems yourself, ask for help don't directly jump to the solutions...)</sup>
 
 
 ## Neural Networks
