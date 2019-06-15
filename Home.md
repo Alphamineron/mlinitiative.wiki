@@ -55,6 +55,7 @@ The best way I found to learn python was to simply try to build something, It ca
 * [The Hitchhiker’s Guide to Python!](https://docs.python-guide.org/) (Recommended)
 <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Another amazing **free** online book (available in physical copy) for both novice and expert Python developers, unlike other resources, this focuses mostly on **practical knowledge** which is important for serious Python Programmers to know!
 * [DataQuest: Numpy tutorial](https://www.dataquest.io/blog/numpy-tutorial-python/)
+* [RealPython.com - Detailed Articles, mostly free](https://realpython.com/)
 * [YT Channel: Python Programmer](https://www.youtube.com/user/consumerchampion) (Recommended)
 * [YT Channel: Corey Schafer](https://www.youtube.com/user/schafer5)
 * [YT: 10 Python Tips and Tricks For Writing Better Code](https://youtu.be/C-gEQdGVXbk)
