@@ -49,15 +49,15 @@ Download the Python3.x version from [Anaconda's Official Website](https://www.an
 The best way I found to learn python was to simply try to build something, It can very well be a simple bookmark storing application. This is helpful if you're already aware of basic programming concepts such as OOP, functions, loops, DataStructures, etc...
 * [A Byte of Python](https://python.swaroopch.com/) (Recommended)
 <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An amazing **free** online book for getting started with Python or to brush up your skills if you're already good with Python.
-* Youtube Channel: [Python Programmer](https://www.youtube.com/user/consumerchampion) (Recommended)
 * [Quick Python + Numpy Intro - Stanford CS231n](http://cs231n.github.io/python-numpy-tutorial/) (Recommended)
 * [Comprehensive Resource for Python](https://lectures.quantecon.org/py/) (Recommended)
 <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Brilliant **free** resource for getting started with Python in regards to Data Science and Economics!
 * [The Hitchhiker’s Guide to Python!](https://docs.python-guide.org/) (Recommended)
 <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Another amazing **free** online book (available in physical copy) for both novice and expert Python developers, unlike other resources, this focuses mostly on **practical knowledge** which is important for serious Python Programmers to know!
 * [DataQuest: Numpy tutorial](https://www.dataquest.io/blog/numpy-tutorial-python/)
-* Youtube: [10 Python Tips and Tricks For Writing Better Code](https://youtu.be/C-gEQdGVXbk)
-* Youtube Channel: [Corey Schafer](https://www.youtube.com/user/schafer5)
+* [YT Channel: Python Programmer](https://www.youtube.com/user/consumerchampion) (Recommended)
+* [YT Channel: Corey Schafer](https://www.youtube.com/user/schafer5)
+* [YT: 10 Python Tips and Tricks For Writing Better Code](https://youtu.be/C-gEQdGVXbk)
 <br>
 
 * [How To Code in Python3 - TUTORIAL SERIES](https://www.digitalocean.com/community/tutorial_series/how-to-code-in-python-3)
